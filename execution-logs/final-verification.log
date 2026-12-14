@@ -1,0 +1,72 @@
+Script started on 2026-12-14 15:01:22+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="159" LINES="39"]
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mecho "=== Terraform Version ==="[27m
+[7mterraform version[27m[A[C[C[C[C[C[C[C[C[C[C[Cecho "=== Terraform Version ==="
+terraform version
+[?2004l=== Terraform Version ===
+Terraform v1.16.4
+on linux_amd64
++ provider registry.terraform.io/kreuzwerker/docker v4.7.0
+
+Your version of Terraform is out of date! The latest version
+is 1.17.3. You can update by downloading from https://developer.hashicorp.com/terraform/install
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mecho "=== Terraform Validation ==="[27m
+[7mterraform validate[27m[A[C[C[C[C[C[C[C[C[C[Cecho "=== Terraform Validation ==="
+terraform validate
+[?2004l=== Terraform Validation ===
+[32m[1mSuccess![0m The configuration is valid.
+[0m
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mecho "=== Terraform State ==="[27m
+[7mterraform state lis[27m[A[C[C[C[C[C[C[C[C[Cecho "=== Terraform State ==="
+terraform state lis
+[?2004l=== Terraform State ===
+Usage: terraform [global options] state <subcommand> [options] [args]
+
+  This command has subcommands for advanced state management.
+
+  These subcommands can be used to slice and dice the Terraform state.
+  This is sometimes necessary in advanced cases. For your safety, all
+  state management commands that modify the state create a timestamped
+  backup of the state prior to making modifications.
+
+  The structure and output of the commands is specifically tailored to work
+  well with the common Unix utilities such as grep, awk, etc. We recommend
+  using those tools to perform more advanced state tasks.
+
+Subcommands:
+    identities          List the identities of resources in the state
+    list                List resources in the state
+    mv                  Move an item in the state
+    pull                Pull current state and output to stdout
+    push                Update remote state from a local state file
+    replace-provider    Replace provider in the state
+    rm                  Remove instances from the state
+    show                Show a resource in the state
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mecho "=== Running Docker Containers ==="[27m
+[7mdocker ps[27m[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "=== Running Docker Containers ==="
+docker ps
+[?2004l=== Running Docker Containers ===
+CONTAINER ID   IMAGE                             COMMAND                  CREATED        STATUS                    PORTS                      NAMES
+abc15e67d4f6   resolvedesk-jenkins:9             "docker-entrypoint.s…"   23 hours ago   Up 27 minutes (healthy)   127.0.0.1:3003->3000/tcp   resolvedesk-jenkins
+50542941ab8e   arunkrishnas/resolvedesk:latest   "docker-entrypoint.s…"   4 days ago     Up 27 minutes (healthy)   127.0.0.1:3002->3000/tcp   resolvedesk
+892b2b221b21   02-dockerize-python-app-web       "python web_app.py"      3 weeks ago    Up 27 minutes             127.0.0.1:8082->5000/tcp   calculator-web
+4b74e0af3a34   mariadb:11                        "docker-entrypoint.s…"   3 weeks ago    Up 27 minutes (healthy)   3306/tcp                   calculator-db
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mecho "=== Retained Nginx Image ==="[27m
+[7mdocker images nginx:alpine[27m[A[C[Cecho "=== Retained Nginx Image ==="
+docker images nginx:alpine
+[?2004l=== Retained Nginx Image ===
+                                                                                                                                           [1m[106m[30mi[0m[0m [96mInfo → [0m[0m [38;5;0m[48;5;14m U [0m In Use
+[39m[1mIMAGE[0m          [39m[1mID[0m             [39m[1mDISK USAGE[0m   [39m[1mCONTENT SIZE[0m   [39m[1mEXTRA[0m
+[34m[1mnginx:alpine[0m   [39m25a0ee122bb0[0m        [39m102MB[0m         [39m29.7MB[0m        
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-14 15:02:36+05:30 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-14 15:03:44+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="159" LINES="39"]
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mecho "=== Correct Terraform State Check ==="[27m
+[7mterraform state list[27m[A[C[C[C[C[C[C[C[Cecho "=== Correct Terraform State Check ==="
+terraform state list
+[?2004l=== Correct Terraform State Check ===
+]0;root@workstation:~/Elevate-Labs-Internship/Task-03[?2004h[root@workstation Task-03]# [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-14 15:04:00+05:30 [COMMAND_EXIT_CODE="0"]
